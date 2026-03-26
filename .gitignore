@@ -1,4 +1,36 @@
+# Binary
 recona
 *.exe
+
+# Test artifacts
 *.test
 *.out
+cover.html
+coverage.txt
+
+# Go build cache
+vendor/
+
+# Claude Code
+.claude/
+
+# Superpowers plans/specs (internal dev docs)
+docs/superpowers/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment / secrets
+.env
+.env.*
+
+# Project details (spec reference, not source)
+project-details.md
